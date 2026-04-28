@@ -3,6 +3,7 @@
 ## Training Changes
 
 - Initial release of the Git CLI training repository
+- Added participant profile for mattc
 
 ## Notes
 
